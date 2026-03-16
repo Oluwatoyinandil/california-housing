@@ -1,0 +1,19 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Environnement virtuel
+venv/
+
+# Fichiers Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Checkpoints Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Données brutes
+data/raw/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
